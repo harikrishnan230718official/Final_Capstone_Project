@@ -139,9 +139,9 @@ The project was developed using the **Agile Scrum methodology**. Development act
 
 | Sprint | Duration | Sprint Goal |
 |---|---|---|
-| Sprint 1 | Days 1–3 | Database and Domain Model |
-| Sprint 2 | Days 4–7 | Data Access and Business Logic |
-| Sprint 3 | Days 8–10 | Application, Testing and Delivery |
+| Sprint 1 | Days 1–2 | Database and Domain Model |
+| Sprint 2 | Days 3–5 | Data Access and Business Logic |
+| Sprint 3 | Days 6–7 | Application, Testing and Delivery |
 
 ### Sprint 1 – Database and Domain Model (Days 1–2)
 
