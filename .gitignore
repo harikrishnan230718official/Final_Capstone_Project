@@ -1,0 +1,7 @@
+config/db.properties
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
