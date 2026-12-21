@@ -21,6 +21,7 @@ WITH Period AS (
       AND cs.ActualEndTime > p.PeriodStart
     GROUP BY r.ChargerID
 )
+
 SELECT s.StationID, s.StationName, s.City,
        COUNT(c.ChargerID) AS TotalChargers,
        CAST(COALESCE(SUM(u.UsedSeconds), 0) / 3600.0 AS DECIMAL(12,2)) AS UsedHours,
