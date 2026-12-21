@@ -731,24 +731,6 @@ The project test suite should be checked against each item above. The existence 
 - Close cursors and connections appropriately.
 - Use a separate test database for integration tests.
 
-## 19. AI assistance disclosure
-
-AI assistance was used to support documentation, explanation, and development troubleshooting. The project author is responsible for reviewing, testing, and understanding the submitted implementation and must be able to explain the code and design decisions.
-
-## 20. Final submission checklist
-
-- [ ] ER diagram covers all required entities and relationships.
-- [ ] SQL schema, sample data, and report scripts are included.
-- [ ] Vehicle–ConnectorType many-to-many mapping is implemented.
-- [ ] SQL Server and MongoDB settings are externalised.
-- [ ] FR1–FR5 are demonstrated from the menu.
-- [ ] BR1–BR4 are tested with allowed and rejected cases.
-- [ ] R1–R3 return expected results.
-- [ ] MongoDB insert, find, date-range search, and aggregation are demonstrated.
-- [ ] At least 15 tests are present and the latest test output is recorded.
-- [ ] README setup and run commands are correct for the submitted repository.
-- [ ] Screenshots or terminal evidence are prepared.
-- [ ] The GitHub repository or ZIP is ready to share with the trainer.
 
 ---
 
