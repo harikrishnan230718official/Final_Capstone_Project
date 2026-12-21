@@ -131,6 +131,83 @@ EVmanagement/
 
 Some local copies may contain additional helper files. Keep the folder names and imports consistent with the actual repository.
 
+## 6. Agile Methodology – Sprint-wise Execution
+
+The project was developed using the **Agile Scrum methodology**. Development activities were divided into three sprints over a planned period of 7 days.
+
+### Sprint Overview
+
+| Sprint | Duration | Sprint Goal |
+|---|---|---|
+| Sprint 1 | Days 1–3 | Database and Domain Model |
+| Sprint 2 | Days 4–7 | Data Access and Business Logic |
+| Sprint 3 | Days 8–10 | Application, Testing and Delivery |
+
+### Sprint 1 – Database and Domain Model (Days 1–2)
+
+**Sprint Goal:** Design the database, identify project entities, and establish the initial application structure.
+
+| Reference | Activities |
+|---|---|
+| S1-O1 | Create Git repository and organise project structure. |
+| S1-O2 | Design the ER diagram and database relationships. |
+| S1-O3 | Create SQL tables, constraints, and sample data. |
+| S1-O4 | Prepare SQL queries for reports R1–R3. |
+| S1-O5 | Develop entity classes with attributes, constructors, getters, and setters. |
+
+**Sprint Deliverables:**
+
+- GitHub repository.
+- ER diagram.
+- SQL database scripts.
+- Report query scripts.
+- Entity classes.
+- `sprint-1` Git tag.
+
+### Sprint 2 – Data Access and Business Logic (Days 2–5)
+
+**Sprint Goal:** Establish database connectivity and implement business operations and validation rules.
+
+| Reference | Activities |
+|---|---|
+| S2-O1 | Configure SQL Server and MongoDB connectivity. |
+| S2-O2 | Define service interfaces covering FR1–FR5. |
+| S2-O3 | Implement custom exceptions. |
+| S2-O4 | Implement service operations and business rules BR1–BR4. |
+| S2-O5 | Review code quality and database connection handling. |
+
+**Sprint Deliverables:**
+
+- Configuration and database utility classes.
+- Service interfaces and implementations.
+- Custom exception classes.
+- Database-connected business operations.
+- Code review notes.
+- `sprint-2` Git tag.
+
+### Sprint 3 – Application, Testing and Delivery (Days 5–7)
+
+**Sprint Goal:** Integrate all modules, complete application testing, and prepare the project for final demonstration.
+
+| Reference | Activities |
+|---|---|
+| S3-O1 | Develop a loop-driven console application using MainModule. |
+| S3-O2 | Implement input validation and exception handling. |
+| S3-O3 | Develop and execute at least 15 unit tests. |
+| S3-O4 | Prepare README and project documentation. |
+| S3-O5 | Complete final submission and project demonstration. |
+
+**Sprint Deliverables:**
+
+- Working console application.
+- Input validation and exception handling.
+- Unit and integration test reports.
+- README documentation.
+- Final project ZIP or GitHub repository.
+- `sprint-3` Git tag.
+- 10-minute project demonstration.
+
+---
 ### Layer responsibilities
 
 | Layer | Responsibility |
